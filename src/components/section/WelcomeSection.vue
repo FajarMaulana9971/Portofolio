@@ -145,7 +145,7 @@
             class="text-xs sm:text-base md:text-xl lg:text-2xl font-light mt-0 md:mt-2 typing-text"
           >
             <p
-              class="bg-gradient-to-r from-cyan-300 via-teal-200 to-emerald-300 bg-clip-text text-transparent drop-shadow-[0_0_25px_rgba(45,212,191,0.8)] font-bold tracking-wide"
+              class="bg-linear-to-r from-cyan-300 via-teal-200 to-emerald-300 bg-clip-text text-transparent drop-shadow-[0_0_25px_rgba(45,212,191,0.8)] font-bold tracking-wide"
               style="
                 font-family:
                   Times New Roman,
@@ -232,7 +232,7 @@ export default {
 
 @keyframes typing {
   to {
-    width: 17ch;
+    width: 17.5ch;
   }
 }
 
@@ -248,14 +248,25 @@ export default {
   }
 }
 
+@media (min-width: 769px) {
+  .arrow-line {
+    transform: scale(1);
+    transform-origin: top left;
+  }
+  .role-container {
+    left: 268px;
+    top: 220px;
+  }
+}
+
 @media (max-width: 768px) {
   .arrow-line {
     transform: scale(0.8);
     transform-origin: top left;
   }
   .role-container {
-    left: 205px;
-    top: 152px;
+    left: 215px;
+    top: 172px;
   }
 }
 
@@ -264,8 +275,8 @@ export default {
     transform: scale(0.6);
   }
   .role-container {
-    left: 155px;
-    top: 134px;
+    left: 150px;
+    top: 138px;
   }
 }
 </style>
