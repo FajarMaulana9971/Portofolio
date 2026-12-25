@@ -287,7 +287,8 @@ const projectsData = {
         "Azure DevOps",
         "SonarCloud",
         "Docker",
-        "SQL"
+        "SQL",
+        "Grafana"
       ],
       role: "Java & SAP Developer",
       achievements: [
@@ -360,7 +361,7 @@ const projectsData = {
       image: "/img/projects/opex.jpg",
       imageTitle: "BNI Internal OPEX System",
       imageSubtitle: "Operational excellence & internal management platform",
-      technologies: ["PHP", "PDO", "PostgreSQL", "Predis", "PHPMailer"],
+      technologies: ["Java", "Spring Boot", "Spring Security", "JWT", "PostgreSQL", "Flyway Migration", "Redis", "RabbitMQ" , "Spring Mail", "Spring Scheduler", "Docker", "Gitlab", "JUnit"],
       role: "Backend Developer",
       achievements: [
         "Built and enhanced internal operational modules used by head office teams",
